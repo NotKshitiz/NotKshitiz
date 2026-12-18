@@ -11,10 +11,17 @@
 ---
 
 ### what i work on
-writing CUDA kernels and understanding LLM inference from the ground up -
-attention, KV cache, quantization, and why everything is memory-bound at decode time.
-also building GenAI systems that actually ship - multi-agent pipelines, agentic RAG,
-and production LLM applications.
+
+**agents & GenAI apps** · multi-agent pipelines, agentic RAG, tool-using agents,
+and production LLM applications. currently at Cidroy Infotech shipping these to real users.
+i build agents the way i build benchmarks: eval suites, failure analysis, and
+safety tests, not just demos.
+
+**LLM inference** · CUDA kernels, quantization on vLLM, and understanding attention,
+KV cache, and why decode is memory-bound, from the ground up.
+
+**where they meet** · fast, reliable agents: latency budgets, cost per task,
+and local quantized models for agent workloads.
 
 ---
 
@@ -33,18 +40,22 @@ and production LLM applications.
 
 ---
 
-### currently
-
+### currently building
+ 
 ```
-→ learning voice AI fundamentals — VAD, STT, TTS pipeline, latency optimization
-→ building toward a real-time voice agent with sub-800ms latency from scratch
-→ open to inference optimization and GenAI roles 
+→ an OS agent with voice, evaluated like a benchmark, not a demo
+   · sandboxed task suite with automatic state checkers
+   · single-agent vs multi-agent ablations, failure analysis
+   · prompt-injection tests, permission tiers, rollback
+   · streaming voice pipeline, target <800 ms voice-to-voice
+→ contributing to vLLM
 ```
-
+ 
 ---
 
 ### reach me
 
+[![Email](https://img.shields.io/badge/Email-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:kshitiziit@gmail.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0a66c2?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/kshitiz-kumar-a51344226)
 [![PyPI](https://img.shields.io/badge/PyPI-litmus--lab-3572A5?style=flat&logo=pypi&logoColor=white)](https://pypi.org/project/litmus-lab/)
 [![X](https://img.shields.io/badge/X-000000?style=flat&logo=x&logoColor=white)](https://x.com/kshitiziit)
